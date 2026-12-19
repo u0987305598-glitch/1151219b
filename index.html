@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html class="w-full min-h-full h-full" style="background-color: rgb(39,28,26)">
+  <head>
+
+    
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>部落勇士試煉：海岸阿美語打怪 RPG | Arcade</title>
+    <link id="game-starting-state-preload" rel="preload" as="fetch" fetchpriority="high" href="/api/spa/game/starting-state?token=SFMyNTY.g2gDdAAAAAJtAAAABmhhc2hpZG0AAAAKbHA4VmExMkFyWG0AAAAOdmlld2VyX3VzZXJfaWR3A25pbG4GADD41YyiAWIAAVGA.47IjBhTyhvld3D5Ht5RmhZV8Un9l2NiJtNb7p54JzQ8">
+
+    
+    <meta name="robots" content="noindex">
+    <link rel="canonical" href="https://arcade.padlet.com/game/lp8Va12ArX">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://arcade.padlet.com/game/lp8Va12ArX?link_shared=1">
+    <meta property="og:title" content="部落勇士試煉：海岸阿美語打怪 RPG | Arcade">
+    <meta property="og:description" content="讓學習像玩遊戲一樣有趣。用 AI 在幾秒內建立互動式學習遊戲。">
+    <meta name="description" content="讓學習像玩遊戲一樣有趣。用 AI 在幾秒內建立互動式學習遊戲。">
+    <meta property="og:image" content="https://arcade.padlet.com/open-graph/social-preview-image.png?timestamp=1797658965972&amp;hashid=lp8Va12ArX&amp;key=social-preview-image-v4">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="675">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://arcade.padlet.com/game/lp8Va12ArX?link_shared=1">
+    <meta name="twitter:title" content="部落勇士試煉：海岸阿美語打怪 RPG | Arcade">
+    <meta name="twitter:description" content="讓學習像玩遊戲一樣有趣。用 AI 在幾秒內建立互動式學習遊戲。">
+    <meta name="twitter:image" content="https://arcade.padlet.com/open-graph/social-preview-image.png?timestamp=1797658965972&amp;hashid=lp8Va12ArX&amp;key=social-preview-image-v4">
+    <meta name="twitter:creator" content="@padlet">
+    <link rel="alternate" type="application/json+oembed" href="https://arcade.padlet.com/api/oembed?url=https%3A%2F%2Farcade.padlet.com%2Fgame%2Flp8Va12ArX%3Flink_shared%3D1" title="部落勇士試煉：海岸阿美語打怪 RPG">
+
+    <meta name="arcade-posthog" data-token="phc_8WGONSU51elepJJYebUkqKGQedkFpIVI65arJ6Nux7E">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon.svg" sizes="400x400">
+    <link rel="apple-touch-icon" href="/favicon.ico">
+
+    <style>
+      html, body { overscroll-behavior: none; }
+
+      .spa-boot {
+        position: fixed;
+        inset: 0;
+        background-color: #fef1dd;
+      }
+
+      /* The box ActivityGameBackground draws in: under the 64px header, inside the game panel's
+      16px margins and 24px corners, clipped 16px above the viewport's bottom edge. Keep in sync
+      with ArcadeActivityView.vue (mx-4, pb-4, rounded-3xl) and ArcadeGameHeaderV2.vue (h-[64px]). */
+      #game-background {
+        position: fixed;
+        top: 64px;
+        left: 16px;
+        right: 16px;
+        height: 100svh;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        clip-path: inset(0 0 80px round 24px);
+        pointer-events: none;
+      }
+
+      /* Below 1024px the Players bar (36px) sits under the game panel and lifts its bottom edge.
+      Keep in sync with xMobilePresenceBar in ArcadeActivityView.vue. */
+      @media (max-width: 1023.98px) {
+        html[data-start-players-bar] #game-background { clip-path: inset(0 0 116px round 24px); }
+      }
+
+      /* Side panels sit beside the game panel, 16px from it: Info from 768px (320px wide), Launch
+      and Players from 1024px (300px). A width the server left unmarked gets no paint. Keep in
+      sync with desktopSidePanelWidth and xPresenceDrawers in ArcadeActivityView.vue. */
+      @media (min-width: 768px) and (max-width: 1023.98px) {
+        html:not([data-start-panel-tablet]) #game-background { display: none; }
+        html[data-start-panel-tablet="info"] #game-background { right: 352px; }
+      }
+
+      @media (min-width: 1024px) {
+        html:not([data-start-panel]) #game-background { display: none; }
+        html[data-start-panel="info"] #game-background { right: 352px; }
+        html[data-start-panel="launch"] #game-background,
+        html[data-start-panel="players"] #game-background { right: 332px; }
+      }
+
+      /* A phone turned sideways hides the header and draws the panel in notch-safe gutters.
+      Keep in sync with isPhoneLandscapeViewport in windowSizeStore.ts. */
+      @media (pointer: coarse) and (orientation: landscape) and (max-height: 500px) {
+        #game-background { display: none; }
+      }
+    </style>
+    <link rel="preload" as="font" type="font/woff2" href="https://padlet.net/sondheim/spa/assets/space-grotesk-latin-wght-normal-BhU9QXUp.woff2" crossorigin>
+
+    <link href="https://padlet.net/sondheim/spa/assets/index-nUod49D9.css" rel="stylesheet">
+
+    <link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/zh_TW-BXyYZB5-.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/GamePage-Ds8tX7fq.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/ArcadeGameLayout.vue_vue_type_script_setup_true_lang-XV1QAMmi.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/index-BYQZG1GV.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/currentDir-XlS9pI3Z.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/useMenuKeyboard-mwGA5Mfl.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/index-sh7q-mpw.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/arcadeHeroImages-TFzn4MzL.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/BaseArcadeSecondaryButton-DjiZC_eW.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/enums-DD3o99ff.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/arcadeCreateTypes-ux69i14W.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/constants-B44Asr1t.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/safe_number_format-B4XEfXPf.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/publishCreatedGame-B6w5cOsR.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/useKeyboard-CA4dJTEw.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/types-DU_6i1Ow.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/AuthButtonV2-BNyTzSDm.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/BaseLoadingSpinner-DjjtcuQX.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/vivaldi_client-2VKUpQDV.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/qr_code-DazH7hEw.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/cssColor-9RwIgbzs.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/partyAssets-CdGn6mWD.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/partyTracking-DtGqfntM.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/partyMotion-C0yoG4NF.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/fitText-TUpkFjUZ.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/processImageUrl-BHS-xlMR.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/file_export-CmjJqyDg.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/wordSearchContent-B_AdsSNU.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/shuffle-5fN9keeJ.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/ArcadeLogo.vue_vue_type_script_setup_true_lang-BuBi2-U5.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/useArcadeHomeLink-C-Eqdtjf.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/generationTypeMapping-BxfR8j7o.js" crossorigin><link rel="modulepreload" href="https://padlet.net/sondheim/spa/assets/useGameData-C94mk0O2.js" crossorigin>
+    <script>
+      if (!Array.prototype.at) {
+        Object.defineProperty(Array.prototype, 'at', {
+          value: function (index) {
+            var i = Math.trunc(index) || 0;
+            return this[i < 0 ? this.length + i : i];
+          },
+          writable: true, enumerable: false, configurable: true,
+        });
+      }
+      if (!String.prototype.replaceAll) {
+        Object.defineProperty(String.prototype, 'replaceAll', {
+          value: function (search, replacement) {
+            if (Object.prototype.toString.call(search) === '[object RegExp]') {
+              if (search.flags.indexOf('g') < 0) throw new TypeError('replaceAll must be called with a global RegExp');
+              return this.replace(search, replacement);
+            }
+            var pattern = String(search).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+            return this.replace(new RegExp(pattern, 'g'), replacement);
+          },
+          writable: true, enumerable: false, configurable: true,
+        });
+      }
+    </script>
+  </head>
+  <body class="w-full min-h-full h-full overflow-x-hidden" style="background-color: rgb(39,28,26)">
+    <a href="#main" class="sr-only">Skip to content</a>
+
+    
+    <div id="app" class="h-full">
+      
+    </div>
+    <script type="module" src="https://padlet.net/sondheim/spa/assets/index-DADQt2D6.js">
+    </script>
+  <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6c41ac5d82c3b98',t:'MTc5NzY1OTE2Mg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6c41ac5d82c3b98',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
